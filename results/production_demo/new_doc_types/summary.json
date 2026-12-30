@@ -1,0 +1,21 @@
+{
+  "model_version": "v001",
+  "risk_cap": 0.005,
+  "drift": {
+    "feature_psi": 4.303852745321585,
+    "score_psi": 0.20802524459666139,
+    "text_oov": 0.3316028170982743,
+    "emb_mmd": 0.07080581730920232,
+    "score": 1002.9211536669894,
+    "limit": 5.205524152936105,
+    "alarm": true,
+    "cause": "text_oov"
+  },
+  "estimated_accuracy": 0.9174292683601379,
+  "decisions": {
+    "auto_accept": 673,
+    "reject_deferred": 311,
+    "review": 246
+  },
+  "to_review": 246
+}

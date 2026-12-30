@@ -1,0 +1,221 @@
+{
+  "seed": 2024,
+  "targets": {
+    "ece": {
+      "value": 0.007489039306928733,
+      "target": 0.05,
+      "pass": true
+    },
+    "aurc_gain_vs_baseline": {
+      "value": 0.0021453512037085576,
+      "target": 0.0,
+      "pass": true
+    },
+    "detect_batches_worst": {
+      "value": 1,
+      "target": 2,
+      "pass": true
+    },
+    "false_alarm_rate": {
+      "value": 0.0,
+      "target": 0.05,
+      "pass": true
+    },
+    "acc_estimate_mae_pts": {
+      "value": 0.9994008387736841,
+      "target": 3.0,
+      "pass": true
+    },
+    "error_auroc": {
+      "value": 0.9448457974929505,
+      "target": 0.85,
+      "pass": true
+    },
+    "auto_error_at_budget": {
+      "value": 0.0038799793067770304,
+      "target": 0.01,
+      "pass": true
+    },
+    "review_yield_x_random": {
+      "value": 4.47731385729059,
+      "target": 3.0,
+      "pass": true
+    },
+    "policy_auto_error_worst_scenario": {
+      "value": 0.003245248029670839,
+      "target": 0.01,
+      "pass": true
+    }
+  },
+  "detail": {
+    "test_accuracy": 0.9702048417132216,
+    "test_decisions": 4833,
+    "calibrator": "platt",
+    "ece_before_calibration": 0.007976791995814372,
+    "conformal": {
+      "all": 0.9805503827850196,
+      "no_boundary": 0.9797794117647058,
+      "boundary": 0.9821542383683876,
+      "singleton_share": 0.8655079660666253
+    },
+    "aurc": {
+      "error_predictor": 0.0022872504894890177,
+      "raw_confidence": 0.004432601693197575,
+      "random": 0.0297951582867784
+    },
+    "errors_caught_at_budget": 0.8958333333333334,
+    "policy_shares": {
+      "auto_accept": 0.7229464100972481,
+      "review": 0.2000827643285744,
+      "reject_deferred": 0.07697082557417753
+    },
+    "policy_auto_accept_error": 0.004293073840870063,
+    "estimator": "error_model",
+    "mae_by_scenario": {
+      "new_doc_types": 0.5695222939939004,
+      "scan_noise": 0.9994008387736841,
+      "stable": 0.19740116150639253
+    },
+    "accuracy_by_scenario": {
+      "new_doc_types": 0.9259330160825454,
+      "scan_noise": 0.8756782241461817,
+      "stable": 0.9722684312573205
+    },
+    "auto_error_by_scenario": {
+      "new_doc_types": 0.011494294095702337,
+      "scan_noise": 0.061586079616621915,
+      "stable": 0.00264596387108392
+    },
+    "detect_batches": {
+      "scan_noise": 1,
+      "new_doc_types": 1
+    },
+    "policy_error_by_scenario": {
+      "new_doc_types": 0.0025452912112591706,
+      "scan_noise": 0.003245248029670839,
+      "stable": 0.002458529968632549
+    },
+    "policy_error_upper95_by_scenario": {
+      "new_doc_types": 0.003780574559919289,
+      "scan_noise": 0.005974880057446914,
+      "stable": 0.002931284333910267
+    },
+    "policy_worst_single_batch": {
+      "new_doc_types": 0.00482315112540193,
+      "scan_noise": 0.008620689655172414,
+      "stable": 0.0055248618784530384
+    },
+    "policy_batches_over_1pct": {
+      "new_doc_types": 0,
+      "scan_noise": 0,
+      "stable": 0
+    },
+    "risk_caps": {
+      "normal": 0.01,
+      "alarm": 0.004,
+      "selection": {
+        "normal": [
+          {
+            "cap": 0.01,
+            "worst_upper_bound": 0.00416448408414902
+          }
+        ],
+        "alarm": [
+          {
+            "cap": 0.01,
+            "worst_upper_bound": 0.017057308798265218
+          },
+          {
+            "cap": 0.0075,
+            "worst_upper_bound": 0.014044725057656936
+          },
+          {
+            "cap": 0.005,
+            "worst_upper_bound": 0.010971691455444821
+          },
+          {
+            "cap": 0.004,
+            "worst_upper_bound": 0.009684546047958974
+          }
+        ]
+      }
+    },
+    "validator_ablation": {
+      "stable": {
+        "auroc_with_validator": 0.9448457974929505,
+        "auroc_without_validator": 0.9107781806118338,
+        "flag_share": 0.15145872129112353,
+        "error_rate_flagged": 0.1407103825136612,
+        "error_rate_not_flagged": 0.009997561570348696
+      },
+      "scan_noise": {
+        "auroc_with_validator": 0.8174852887646498,
+        "auroc_without_validator": 0.7856275763108003,
+        "flag_share": 0.6460212467428342,
+        "error_rate_flagged": 0.18057710207880856,
+        "error_rate_not_flagged": 0.04246885617214043
+      },
+      "new_doc_types": {
+        "auroc_with_validator": 0.9350727485699848,
+        "auroc_without_validator": 0.9104469669002829,
+        "flag_share": 0.32924869425472075,
+        "error_rate_flagged": 0.19890176937156803,
+        "error_rate_not_flagged": 0.018867924528301886
+      }
+    },
+    "policy_shares_by_scenario": {
+      "new_doc_types": {
+        "auto_accept_share": 0.5543284912898934,
+        "review_share": 0.20010690617813687,
+        "deferred_share": 0.24050658101909783,
+        "rescan_share": 0.005058021512871893
+      },
+      "scan_noise": {
+        "auto_accept_share": 0.17230225137744434,
+        "review_share": 0.20011143383811109,
+        "deferred_share": 0.6275863147844445,
+        "rescan_share": 0.0
+      },
+      "stable": {
+        "auto_accept_share": 0.7304617183044259,
+        "review_share": 0.2000228899872727,
+        "deferred_share": 0.06951539170830151,
+        "rescan_share": 0.0
+      }
+    },
+    "retraining": {
+      "scan_noise": {
+        "n_labels": 475,
+        "before": {
+          "accuracy": 0.8753874767513949,
+          "ece": 0.026018260837857646
+        },
+        "after_routed_reviews": {
+          "accuracy": 0.8879933870634429,
+          "ece": 0.012747361988143312
+        },
+        "after_random_reviews": {
+          "accuracy": 0.887373424261211,
+          "ece": 0.018437872324188906
+        }
+      },
+      "new_doc_types": {
+        "n_labels": 508,
+        "before": {
+          "accuracy": 0.9276155717761557,
+          "ece": 0.02591501204153434
+        },
+        "after_routed_reviews": {
+          "accuracy": 0.9450527169505272,
+          "ece": 0.009738441257581224
+        },
+        "after_random_reviews": {
+          "accuracy": 0.9330900243309003,
+          "ece": 0.01917566849705852
+        }
+      }
+    }
+  },
+  "data": "synthetic; reviewer labels in the retraining loop come from the generator, not humans",
+  "minutes": 7.7
+}

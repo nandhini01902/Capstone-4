@@ -1,0 +1,218 @@
+{
+  "seed": 42,
+  "targets": {
+    "ece": {
+      "value": 0.009061809674876558,
+      "target": 0.05,
+      "pass": true
+    },
+    "aurc_gain_vs_baseline": {
+      "value": 0.001393422298180879,
+      "target": 0.0,
+      "pass": true
+    },
+    "detect_batches_worst": {
+      "value": 1,
+      "target": 2,
+      "pass": true
+    },
+    "false_alarm_rate": {
+      "value": 0.0,
+      "target": 0.05,
+      "pass": true
+    },
+    "acc_estimate_mae_pts": {
+      "value": 2.633847478181265,
+      "target": 3.0,
+      "pass": true
+    },
+    "error_auroc": {
+      "value": 0.9505024699886603,
+      "target": 0.85,
+      "pass": true
+    },
+    "auto_error_at_budget": {
+      "value": 0.0026888948642108095,
+      "target": 0.01,
+      "pass": true
+    },
+    "review_yield_x_random": {
+      "value": 4.631356736242885,
+      "target": 3.0,
+      "pass": true
+    },
+    "policy_auto_error_worst_scenario": {
+      "value": 0.003181818181818182,
+      "target": 0.01,
+      "pass": true
+    }
+  },
+  "detail": {
+    "test_accuracy": 0.9707463970746397,
+    "test_decisions": 4649,
+    
+    "calibrator": "platt",
+    "ece_before_calibration": 0.009769308564482966,
+    "conformal": {
+      "all": 0.9840825984082598,
+      "no_boundary": 0.9840960727036676,
+      "boundary": 0.9840561224489796,
+      "singleton_share": 0.8896536889653689
+    },
+    "aurc": {
+      "error_predictor": 0.002001654234677121,
+      "raw_confidence": 0.003395076532858,
+      "random": 0.029253602925360292
+    },
+    "errors_caught_at_budget": 0.9264705882352942,
+    "policy_shares": {
+      "auto_accept": 0.7526349752634975,
+      "review": 0.200043020004302,
+      "reject_deferred": 0.047322004732200475
+    },
+    "policy_auto_accept_error": 0.002572163475278651,
+    "estimator": "error_model",
+    "mae_by_scenario": {
+      "new_doc_types": 0.9357979410149098,
+      "scan_noise": 2.633847478181265,
+      "stable": 0.31722143315912443
+    },
+    "accuracy_by_scenario": {
+      "new_doc_types": 0.9293314719386154,
+      "scan_noise": 0.86727558258325,
+      "stable": 0.9719603389930519
+    },
+    "auto_error_by_scenario": {
+      "new_doc_types": 0.012239646341843376,
+      "scan_noise": 0.06183574358269674,
+      "stable": 0.002474039719600278
+    },
+    "detect_batches": {
+      "scan_noise": 1,
+      "new_doc_types": 1
+    },
+    "policy_error_by_scenario": {
+      "new_doc_types": 0.0026052974381241857,
+      "scan_noise": 0.003181818181818182,
+      "stable": 0.0022929592662530346
+    },
+    "policy_error_upper95_by_scenario": {
+      "new_doc_types": 0.0038272991974694784,
+      "scan_noise": 0.005858301704829307,
+      "stable": 0.002739537480997386
+    },
+    "policy_worst_single_batch": {
+      "new_doc_types": 0.0044444444444444444,
+      "scan_noise": 0.01171875,
+      "stable": 0.010183299389002037
+    },
+    "policy_batches_over_1pct": {
+      "new_doc_types": 0,
+      "scan_noise": 1,
+      "stable": 1
+    },
+    "risk_caps": {
+      "normal": 0.01,
+      "alarm": 0.005,
+      "selection": {
+        "normal": [
+          {
+            "cap": 0.01,
+            "worst_upper_bound": 0.0032654530436356105
+          }
+        ],
+        "alarm": [
+          {
+            "cap": 0.01,
+            "worst_upper_bound": 0.014864441852973554
+          },
+          {
+            "cap": 0.0075,
+            "worst_upper_bound": 0.011892889087286742
+          },
+          {
+            "cap": 0.005,
+            "worst_upper_bound": 0.007131763187448743
+          }
+        ]
+      }
+    },
+    "validator_ablation": {
+      "stable": {
+        "auroc_with_validator": 0.9505024699886603,
+        "auroc_without_validator": 0.9343579332907548,
+        "flag_share": 0.1591740159174016,
+        "error_rate_flagged": 0.13648648648648648,
+        "error_rate_not_flagged": 0.008953696597595293
+      },
+      "scan_noise": {
+        "auroc_with_validator": 0.8486045954638421,
+        "auroc_without_validator": 0.8204182221850503,
+        "flag_share": 0.6283524904214559,
+        "error_rate_flagged": 0.17458279845956354,
+        "error_rate_not_flagged": 0.032555615843733045
+      },
+      "new_doc_types": {
+        "auroc_with_validator": 0.9190449154121164,
+        "auroc_without_validator": 0.8927706476432113,
+        "flag_share": 0.3303375274615538,
+        "error_rate_flagged": 0.17533252720677148,
+        "error_rate_not_flagged": 0.014315538323889055
+      }
+    },
+    "policy_shares_by_scenario": {
+      "new_doc_types": {
+        "auto_accept_share": 0.5738316139616959,
+        "review_share": 0.20009897871495091,
+        "deferred_share": 0.22080275357891135,
+        "rescan_share": 0.005266653744441787
+      },
+      "scan_noise": {
+        "auto_accept_share": 0.18270432864666747,
+        "review_share": 0.20008098995400525,
+        "deferred_share": 0.6172146813993273,
+        "rescan_share": 0.0
+      },
+      "stable": {
+        "auto_accept_share": 0.7518553544938671,
+        "review_share": 0.19998827444898304,
+        "deferred_share": 0.048156371057149865,
+        "rescan_share": 0.0
+      }
+    },
+    "retraining": {
+      "scan_noise": {
+        "n_labels": 508,
+        "before": {
+          "accuracy": 0.8719362745098039,
+          "ece": 0.030349854087712753
+        },
+        "after_routed_reviews": {
+          "accuracy": 0.8929738562091504,
+          "ece": 0.01864648456959165
+        },
+        "after_random_reviews": {
+          "accuracy": 0.8805147058823529,
+          "ece": 0.028178014932504644
+        }
+      },
+      "new_doc_types": {
+        "n_labels": 468,
+        "before": {
+          "accuracy": 0.9271551724137931,
+          "ece": 0.033246546212969165
+        },
+        "after_routed_reviews": {
+          "accuracy": 0.934698275862069,
+          "ece": 0.02065362887906617
+        },
+        "after_random_reviews": {
+          "accuracy": 0.9318965517241379,
+          "ece": 0.02606914658741702
+        }
+      }
+    }
+  },
+  "data": "synthetic; reviewer labels in the retraining loop come from the generator, not humans",
+  "minutes": 15.7
+}

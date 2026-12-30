@@ -1,0 +1,89 @@
+wrote 100 docs to results/production_demo/scan_noise/batch.jsonl
+wrote 300 docs to results/production_demo/scan_noise/holdout.jsonl
+{
+  "model_version": "v001",
+  "risk_cap": 0.0015,
+  "drift": {
+    "feature_psi": 3.0653925403152367,
+    "score_psi": 0.9208673468246745,
+    "text_oov": 0.1447622050439925,
+    "emb_mmd": 0.00355752716572888,
+    "score": 412.12500216859337,
+    "limit": 5.235158101796181,
+    "alarm": true,
+    "cause": "text_oov"
+  },
+  "estimated_accuracy": 0.8399627208709717,
+  "decisions": {
+    "reject_deferred": 827,
+    "review": 231,
+    "auto_accept": 96
+  },
+  "to_review": 231
+}
+wrote 231 SIMULATED labels to results/production_demo/scan_noise/reviews_SIMULATED.csv
+wrote 60 items to results/production_demo/scan_noise/review.html
+wrote 100 docs to results/production_demo/new_doc_types/batch.jsonl
+wrote 300 docs to results/production_demo/new_doc_types/holdout.jsonl
+{
+  "model_version": "v001",
+  "risk_cap": 0.0015,
+  "drift": {
+    "feature_psi": 4.264360891471248,
+    "score_psi": 0.07602050161665275,
+    "text_oov": 0.3316028170982743,
+    "emb_mmd": 0.07696035054403783,
+    "score": 1002.9211536669894,
+    "limit": 5.235158101796181,
+    "alarm": true,
+    "cause": "text_oov"
+  },
+  "estimated_accuracy": 0.9228426218032837,
+  "decisions": {
+    "auto_accept": 545,
+    "reject_deferred": 439,
+    "review": 246
+  },
+  "to_review": 246
+}
+wrote 246 SIMULATED labels to results/production_demo/new_doc_types/reviews_SIMULATED.csv
+wrote 60 items to results/production_demo/new_doc_types/review.html
+v002 rejected ['labels are SIMULATED; production promotion needs human labels']
+v003 accepted []
+v004 rejected ['frozen_stable: accuracy fell 0.9703 -> 0.9679', 'drift_holdout: accuracy fell 0.8568 -> 0.7941']
+[
+  {
+    "time": "2026-12-29T08:51:36+00:00",
+    "action": "init",
+    "version": "v001"
+  },
+  {
+    "time": "2026-12-29T08:53:28+00:00",
+    "action": "rejected",
+    "version": "v002",
+    "reason": "labels are SIMULATED; production promotion needs human labels"
+  },
+  {
+    "time": "2026-12-29T08:55:11+00:00",
+    "action": "accepted",
+    "version": "v003",
+    "reason": ""
+  },
+  {
+    "time": "2026-12-29T08:55:11+00:00",
+    "action": "promote",
+    "version": "v003"
+  },
+  {
+    "time": "2026-12-29T08:55:11+00:00",
+    "action": "rollback",
+    "version": "v001",
+    "reason": "rollback drill"
+  },
+  {
+    "time": "2026-12-29T08:57:01+00:00",
+    "action": "rejected",
+    "version": "v004",
+    "reason": "frozen_stable: accuracy fell 0.9703 -> 0.9679; drift_holdout: accuracy fell 0.8568 -> 0.7941"
+  }
+]

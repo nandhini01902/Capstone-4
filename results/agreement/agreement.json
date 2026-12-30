@@ -1,0 +1,12 @@
+{
+  "reviewers": [
+    "Person 1",
+    "Person 2"
+  ],
+  "simulated": false,
+  "items_in_both": 60,
+  "percent_agreement": 0.8333333333333334,
+  "cohen_kappa": 0.6724890829694323,
+  "disagreements": 10,
+  "kappa_target_0.70_met": false
+}
